@@ -1,0 +1,16 @@
+seed: 42
+env:
+  state_path: data/processed/toy_state.pkl
+  horizon: 24
+  obs_features: [queues, cap_forecast, sector_load, weather_feat]
+rl:
+  algo: ppo_simple
+  epochs: 5
+  batch_size: 64
+  lr: 0.0005
+  gamma: 0.99
+  clip_eps: 0.2
+logging:
+  mlflow_uri: null
+  run_name: rl_ppo_toy
+artifacts_dir: runs/policies/ppo_toy

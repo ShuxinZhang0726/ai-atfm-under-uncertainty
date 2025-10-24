@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "AI for Air Traffic Flow Management Under Uncertainty"
+authors:
+  - family-names: "Wang"
+    given-names: "Kyle"
+    email: "kyle@example.com"
+keywords:
+  - air traffic flow management
+  - reinforcement learning
+  - stochastic optimization
+  - robust mpc
+license: MIT
+version: "0.1.0"

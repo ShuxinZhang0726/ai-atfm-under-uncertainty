@@ -1,0 +1,13 @@
+seed: 42
+env:
+  state_path: data/processed/toy_state.pkl
+  horizon: 24
+mpc:
+  lookahead: 6
+  chance_constraint: 0.1
+  risk_weight: 10.0
+  max_ground_delay_per_flight: 120
+logging:
+  mlflow_uri: null
+  run_name: robust_mpc_toy
+artifacts_dir: runs/policies/robust_mpc_toy

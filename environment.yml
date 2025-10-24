@@ -1,0 +1,27 @@
+name: atfm-ai
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - pyarrow
+  - scipy
+  - scikit-learn
+  - pytorch
+  - pip
+  - pip:
+      - gymnasium
+      - mlflow
+      - hydra-core
+      - omegaconf
+      - pyyaml
+      - tqdm
+      - typer
+      - rich
+      - networkx
+      - pre-commit
+      - pytest
+      - mypy
+      - black
+      - isort
